@@ -35,3 +35,7 @@ without running the code.
 - Never use the construction "it is not x, it is y" or "not only x, but y".
 - Prefer short declarative sentences; use semicolons to join closely related clauses.
 - Do not use emojis.
+- Write in a report or paper register. Do not name people (except as authors), and do not narrate
+  meetings, requests, or open questions ("X asked", "if the client wants"). State decisions and
+  their grounds impersonally: "a decision was made to...", "owing to..., it was found that...,
+  and so ... was chosen".

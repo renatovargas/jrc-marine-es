@@ -44,6 +44,10 @@ That workbook has a different fleet definition and a different economic variable
 prepared in its own section, [Extending the series back to 2002](#sec-dcf-extension),
 and joins the pipeline just before the allocation.
 
+Country-years that neither data call covers are left empty in these accounts. An experimental
+estimate for them, with its own validation and outputs, is documented separately in
+[Experimental: estimating the missing country-years](../experimental-backcast/).
+
 The routine has three components, and they run in this order because the second depends on the
 first:
 

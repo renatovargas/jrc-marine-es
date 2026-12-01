@@ -5,6 +5,7 @@ project:
   resources:
     - data/outputs/gis/
     - data/outputs/results/
+    - data/outputs/experimental/
   render:
     # QGIS writes layer metadata sidecars that also use the .qmd extension, and
     # reference/ holds source material we read but never publish. Both must stay
@@ -38,6 +39,8 @@ website:
         contents:
           - text: "Marine ES Processing"
             href: documentation/methods/marine-processing/
+          - text: "Experimental: Missing Country-Years"
+            href: documentation/methods/experimental-backcast/
       - section: "Data"
         contents:
           - text: "STECF Fleet Segment Data"
