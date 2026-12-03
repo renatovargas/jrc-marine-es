@@ -49,7 +49,9 @@ observed prices in three widening passes: same country, then same sub-region, th
 
 The source is `data/stecf/STECF_25 07_EU Fleet Economic and Transversal data_fleet segment
 level.xlsx`, 285 MB, from the 2025 Fleet Economic data call. It is gitignored and must never be
-committed. `data/stecf/stecf_to_rds.R` converts it; run `Rscript data/stecf/stecf_to_rds.R` from the
+committed. If it is missing, it is in the STECF 25-07 data zip (`STECF_25-07_AER_data.zip`, about
+420 MB): https://stecf.jrc.ec.europa.eu/documents/d/stecf/stecf_25-07_data, linked from
+https://stecf.ec.europa.eu/data-dissemination/aer_en. `data/stecf/stecf_to_rds.R` converts it; run `Rscript data/stecf/stecf_to_rds.R` from the
 project root. It takes about 35 seconds and produces:
 
 - `data/stecf/FS_landings_FAO_2008-2024.RDS`, 1,810,826 rows. Species by FAO sub-region, per fleet
