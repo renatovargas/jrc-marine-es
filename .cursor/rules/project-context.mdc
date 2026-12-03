@@ -10,10 +10,8 @@ built the 2018 and 2023 assessments with a hand-run R script plus manual steps i
 We were hired to make that routine compact, reproducible and repeatable for future data vintages,
 and to publish it as a Quarto site on GitHub Pages so the team can inspect it.
 
-The source method is `reference/marine-methods.docx`, a JRC report. Chapter 4 covers fish
-provisioning; Equations 1 to 7 and Boxes 1 and 2 are the ones the code implements. The original
-script is `reference/old-processing-script.R`. `reference/emdb_processing.qmd` is a style reference
-from another project, not part of this one.
+The source method is the JRC marine methods report. Chapter 4 covers fish provisioning;
+Equations 1 to 7 and Boxes 1 and 2 are the ones the code implements.
 
 The method in one paragraph: fish provisioning is valued with the resource rent approach. For each
 fleet segment, net economic result equals income minus expenditure (Eq. 3). That single figure is
@@ -195,7 +193,7 @@ to 3 JRC / title / year, row 4 blank, two-row bold headers (species group then f
 10, 1 pt under headers, 1 pt above and below Total, `#,##0.00`. `writexl` is only for the flat
 panel. Keep the writer in the processing page; no Python and no standalone helper file.
 
-Replicable from our panel, one-to-one with `reference/marine-methods.docx` chapter 4:
+Replicable from our panel, one-to-one with the methods report chapter 4:
 
 - Tables 2-3: Europe SUT by fishing region (Baltic, Black, Mediterranean, NEAO, ROW, unknown).
   Use sits in the primary-sector / fisheries column, as in the report.
@@ -225,8 +223,8 @@ use `sub_reg_clean` under the EEZ label, with a note.
 Do not fold this into Eq. 3 to 7. Apply it after allocation, as a last step like HICP deflation.
 It is a companion overlay, not a column of the official SUT.
 
-Source method: `reference/marine-methods.docx` chapter 4.5, and `reference/AP_Deliverable4.pdf`
-(BioMESES Deliverable 4, Peris Tamayo 2024). Wild-capture **FSI** uses FAO GFCM (Mediterranean and
+Source method: the methods report chapter 4.5, and BioMESES Deliverable 4 (Peris Tamayo
+2024). Wild-capture **FSI** uses FAO GFCM (Mediterranean and
 Black Sea) plus ICES (Baltic and NEAO); fishing-mortality score plus stock-abundance score; total
 score maps to risk (methods Table 17 / D4 Table 1): critical -4.00 to -0.01, zero or no data 0,
 high 0.01 to 3.44, intermediate 3.45 to 5.44, low 5.45 to 7.44, riskless 7.45 to 8.00. Methods
