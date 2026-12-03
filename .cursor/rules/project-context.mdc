@@ -27,6 +27,11 @@ observed prices in three widening passes: same country, then same sub-region, th
 
 - `_quarto.yml` sets `output-dir: docs`, `execute-dir: project`, and a `render:` list that excludes
   `data/` and `reference/`. That exclusion is load-bearing; see the QGIS trap below.
+- `reference/` is gitignored. For the repo owner only, a copy is kept on OneDrive and the folder
+  can be reconstituted with
+  `rclone copy "OneDrive:_WORK/2026-08-European-Commission/gitignored/fish-provisioning/reference/" reference/`.
+  After adding files to `reference/`, push them back with the same command, arguments reversed.
+  Other collaborators have no access to that remote and should not attempt it.
 - `documentation/methods/marine-processing/index.qmd` is the main deliverable, the annotated
   processing routine.
 - `documentation/methods/marine-methods/index.qmd` is a stub for the method write-up.
